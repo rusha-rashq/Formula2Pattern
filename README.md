@@ -4,6 +4,9 @@
 Math formulas. Each one a doorway into a living pattern.
  
 ---
+Check it out here -> https://formula-to-pattern.vercel.app/
+
+---
  
 ## What it is
  
